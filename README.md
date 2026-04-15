@@ -1,2 +1,14 @@
-# participant-manager-service
-A backend system for managing user registration and participation logic, built with Node.js, Prisma, and PostgreSQL
+# Game Platform Assignment
+
+Backend service implementing a join-game flow using Prisma and PostgreSQL.
+
+## 🚀 Tech Stack
+- Node.js
+- Prisma ORM
+- PostgreSQL
+- Docker & Docker Compose
+
+## ▶️ Run the project
+
+```bash
+docker-compose up --build
